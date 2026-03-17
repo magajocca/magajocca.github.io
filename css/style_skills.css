@@ -1,0 +1,29 @@
+.navlist{
+	font-size: 18px;
+	list-style-type:none;
+	display: flex; 
+	gap: 7px;
+}
+body {
+    background: #c9c6bf;
+}
+.skill_list{
+	list-style-type:none;
+}
+.grid-container {
+	text-align:left;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+	gap: 100px;
+	padding:50px;
+}
+.pfp {
+	float:right;
+    max-width: 200px;
+    height: auto;
+    border-radius: 10px;
+}
+.grid-item img {
+    width: 100%;
+    height: auto;
+}

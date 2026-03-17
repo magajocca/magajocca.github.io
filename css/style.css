@@ -1,0 +1,32 @@
+.navlist{
+	font-size: 18px;
+	list-style-type:none;
+	display: flex; 
+	gap: 7px;
+}
+body {
+    background: #c9c6bf;
+}
+.grid-container {
+	text-align: center;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+	gap: 20px;
+	padding:50px;
+}
+.pfp{
+	max-width: 200px;
+	height: auto;
+	display: block;
+	float:right;
+}
+.fname{
+	font-size: 40px;
+}
+.tagline{
+	font-size:20px;
+}
+.grid-item img {
+    width: 100%;
+    height: auto;
+}
